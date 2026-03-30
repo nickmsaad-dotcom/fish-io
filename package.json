@@ -1,0 +1,15 @@
+{
+  "name": "fish-eat-fish",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["shared", "server", "client"],
+  "scripts": {
+    "build": "cd client && npx vite build",
+    "dev": "concurrently \"cd server && npx tsx watch src/main.ts\" \"cd client && npx vite --port 5173\"",
+    "start": "cd server && node --import tsx src/main.ts"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "typescript": "^5.7.0"
+  }
+}

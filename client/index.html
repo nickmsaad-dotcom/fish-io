@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Fish Eat Fish</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- Name Entry Screen -->
+  <div id="nameScreen" class="screen">
+    <h1>Fish Eat Fish</h1>
+    <p>Enter the ocean and grow!</p>
+    <input type="text" id="nameInput" placeholder="Your name" maxlength="16" autocomplete="off" />
+    <div id="starterFish" class="fish-picker"></div>
+    <button id="playBtn">Play</button>
+  </div>
+
+  <!-- HUD Overlay -->
+  <div id="hud" class="hidden">
+    <div id="hudTop">
+      <div id="fishInfo">
+        <span id="fishName">Guppy</span>
+        <span id="fishTier">Tier 1</span>
+      </div>
+      <div id="hungerBar">
+        <div id="hungerFill"></div>
+      </div>
+      <div id="score">Score: 0</div>
+      <div id="depthIndicator">Surface</div>
+    </div>
+    <div id="leaderboard"></div>
+    <canvas id="minimap" width="180" height="135"></canvas>
+  </div>
+
+  <!-- Evolution Picker -->
+  <div id="evolutionScreen" class="screen hidden">
+    <h2>Evolve!</h2>
+    <p>Choose your next form:</p>
+    <div id="evolutionOptions" class="fish-picker"></div>
+  </div>
+
+  <!-- Death Screen -->
+  <div id="deathScreen" class="screen hidden">
+    <h2>You were eaten!</h2>
+    <p id="deathInfo"></p>
+    <p id="deathScore"></p>
+    <button id="respawnBtn">Play Again</button>
+  </div>
+
+  <script type="module" src="src/main.ts"></script>
+</body>
+</html>
